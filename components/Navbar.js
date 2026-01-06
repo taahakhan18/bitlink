@@ -3,7 +3,7 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-   <nav className='flex  h-16 bg-violet-400 sm:justify-between items-center justify-between px-6 text-white md:w-full w-full'>
+   <nav className='flex  h-16 bg-violet-400  items-center justify-between px-6 text-white md:w-full w-full'>
     <div className="logo font-bold text-xl">
          <Link href="/"> BitLinks</Link>
         </div>
